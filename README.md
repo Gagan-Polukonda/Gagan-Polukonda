@@ -33,5 +33,4 @@ At-least-once delivery with idempotency keys for exactly-once effect.
 Founding developer at a pre-seed healthcare startup — backend, data, and the
 AWS the platform runs on.
 
-[LinkedIn](https://www.linkedin.com/in/gagan-polukonda/)
-[Portfolio](https://gagan-website.gaganpolukonda.workers.dev/)
+[LinkedIn](https://www.linkedin.com/in/gagan-polukonda/) · [Portfolio](https://gagan-website.gaganpolukonda.workers.dev/)
